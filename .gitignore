@@ -1,0 +1,4 @@
+myenvfast/
+__pycache__/
+*.pyc
+.env
